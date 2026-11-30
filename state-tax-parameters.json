@@ -275,7 +275,7 @@
       "source": "https://www.ftb.ca.gov/forms/2025/2025-540-booklet.html",
       "sourceDocument": "2025 Form 540 Booklet",
       "sourcePublisher": "California FTB",
-      "verifiedOn": "2026-09-11"
+      "verifiedOn": "2026-11-29"
     },
     {
       "code": "CO",
@@ -309,7 +309,7 @@
       "source": "https://tax.colorado.gov/individual-income-tax-guide",
       "sourceDocument": "Individual Income Tax Guide (rev. January 2026)",
       "sourcePublisher": "Colorado DOR",
-      "verifiedOn": "2026-09-11"
+      "verifiedOn": "2026-11-29"
     },
     {
       "code": "CT",
@@ -401,7 +401,7 @@
       "source": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
       "sourceDocument": "IP 2026(7)",
       "sourcePublisher": "Connecticut DRS",
-      "verifiedOn": "2026-09-11"
+      "verifiedOn": "2026-11-29"
     },
     {
       "code": "DC",
@@ -517,7 +517,7 @@
       "source": "https://revenuefiles.delaware.gov/2025/PITForms_Instructions/Instructions/PIT-EST_Instructions_2026-01.pdf",
       "sourceDocument": "PIT-EST 2026 Instructions",
       "sourcePublisher": "Delaware Division of Revenue",
-      "verifiedOn": "2026-09-11"
+      "verifiedOn": "2026-11-29"
     },
     {
       "code": "FL",
@@ -697,7 +697,7 @@
       "source": "https://files.hawaii.gov/tax/news/announce/ann24-03.pdf",
       "sourceDocument": "Announcement No. 2024-03",
       "sourcePublisher": "Hawaii DOTAX",
-      "verifiedOn": "2026-09-11"
+      "verifiedOn": "2026-11-29"
     },
     {
       "code": "IA",
@@ -917,7 +917,7 @@
       "source": "https://www.mass.gov/info-details/massachusetts-personal-income-tax-exemptions",
       "sourceDocument": "Massachusetts Personal Income Tax Exemptions",
       "sourcePublisher": "Mass.gov / DOR",
-      "verifiedOn": "2026-09-11"
+      "verifiedOn": "2026-11-29"
     },
     {
       "code": "MD",
@@ -1096,7 +1096,7 @@
       "source": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
       "sourceDocument": "Individual Income Tax Rate Schedule 2026 (rev. 20 May 2026)",
       "sourcePublisher": "Maine Revenue Services",
-      "verifiedOn": "2026-09-11"
+      "verifiedOn": "2026-11-29"
     },
     {
       "code": "MI",
@@ -1205,7 +1205,7 @@
       "source": "https://www.revenue.state.mn.us/sites/default/files/2025-12/inflation-adjusted-amounts-2026.pdf",
       "sourceDocument": "2026 Inflation-Adjusted Amounts",
       "sourcePublisher": "Minnesota DOR",
-      "verifiedOn": "2026-09-11"
+      "verifiedOn": "2026-11-29"
     },
     {
       "code": "MO",
@@ -1662,7 +1662,7 @@
       "source": "https://www.nj.gov/treasury/taxation/njit2.shtml",
       "sourceDocument": "NJ Income Tax — Exemptions",
       "sourcePublisher": "NJ Division of Taxation",
-      "verifiedOn": "2026-09-11"
+      "verifiedOn": "2026-11-29"
     },
     {
       "code": "NM",
@@ -1914,7 +1914,7 @@
       "source": "https://www.tax.ny.gov/pdf/current_forms/it/it2105i.pdf",
       "sourceDocument": "IT-2105-I (2026)",
       "sourcePublisher": "New York State Dept of Taxation and Finance",
-      "verifiedOn": "2026-09-11"
+      "verifiedOn": "2026-11-29"
     },
     {
       "code": "OH",
@@ -2064,7 +2064,7 @@
       "source": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2026.pdf",
       "sourceDocument": "Withholding Tax Formulas 150-206-436 (rev. 31 Dec 2025)",
       "sourcePublisher": "Oregon DOR",
-      "verifiedOn": "2026-09-11"
+      "verifiedOn": "2026-11-29"
     },
     {
       "code": "PA",
@@ -2148,7 +2148,7 @@
       "source": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2025-11/ADV_2025_22_Inflation_Adjustments.pdf",
       "sourceDocument": "ADV 2025-22 Inflation Adjustments; 2026 RI-1040ES",
       "sourcePublisher": "Rhode Island Division of Taxation",
-      "verifiedOn": "2026-09-11"
+      "verifiedOn": "2026-11-29"
     },
     {
       "code": "SC",
@@ -2386,7 +2386,26 @@
       "bracketsSingle": null,
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
-      "payrollPrograms": [],
+      "payrollPrograms": [
+        {
+          "id": "waPfml",
+          "program": "WA Paid Family and Medical Leave (PFML)",
+          "rate": 0.00807159,
+          "wageBase": 184500,
+          "effectiveFrom": "2026-01-01",
+          "source": "https://paidleave.wa.gov/calculate-your-premiums/",
+          "verifiedOn": "2026-09-11"
+        },
+        {
+          "id": "waCares",
+          "program": "WA Cares Fund",
+          "rate": 0.0058,
+          "wageBase": null,
+          "effectiveFrom": "2023-07-01",
+          "source": "https://wacaresfund.wa.gov/",
+          "verifiedOn": "2026-09-11"
+        }
+      ],
       "supplementalRate": null,
       "supplementalSource": null,
       "source": "https://dor.wa.gov/",
