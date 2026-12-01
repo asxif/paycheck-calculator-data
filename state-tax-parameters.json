@@ -1992,13 +1992,214 @@
       ],
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
-      "localTaxes": [],
+      "localTaxes": [
+        {
+          "id": "allegany",
+          "name": "Allegany County",
+          "rate": 0.032,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "anne-arundel",
+          "name": "Anne Arundel County",
+          "rate": 0.032,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "baltimore-city",
+          "name": "Baltimore City",
+          "rate": 0.032,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "baltimore-county",
+          "name": "Baltimore County",
+          "rate": 0.032,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "calvert",
+          "name": "Calvert County",
+          "rate": 0.032,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "caroline",
+          "name": "Caroline County",
+          "rate": 0.032,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "carroll",
+          "name": "Carroll County",
+          "rate": 0.0303,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "cecil",
+          "name": "Cecil County",
+          "rate": 0.0274,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "charles",
+          "name": "Charles County",
+          "rate": 0.0303,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "dorchester",
+          "name": "Dorchester County",
+          "rate": 0.033,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "frederick",
+          "name": "Frederick County",
+          "rate": 0.032,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "garrett",
+          "name": "Garrett County",
+          "rate": 0.0265,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "harford",
+          "name": "Harford County",
+          "rate": 0.0306,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "howard",
+          "name": "Howard County",
+          "rate": 0.032,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "kent",
+          "name": "Kent County",
+          "rate": 0.033,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "montgomery",
+          "name": "Montgomery County",
+          "rate": 0.032,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "prince-georges",
+          "name": "Prince George's County",
+          "rate": 0.032,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "queen-annes",
+          "name": "Queen Anne's County",
+          "rate": 0.032,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "somerset",
+          "name": "Somerset County",
+          "rate": 0.032,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "st-marys",
+          "name": "St. Mary's County",
+          "rate": 0.032,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "talbot",
+          "name": "Talbot County",
+          "rate": 0.024,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "washington",
+          "name": "Washington County",
+          "rate": 0.0295,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "wicomico",
+          "name": "Wicomico County",
+          "rate": 0.032,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "worcester",
+          "name": "Worcester County",
+          "rate": 0.0225,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "nonresident",
+          "name": "I live outside Maryland",
+          "rate": 0.0225,
+          "basis": "state_taxable_income",
+          "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
+          "verifiedOn": "2026-12-01"
+        }
+      ],
       "supplementalRate": 0.065,
       "supplementalSource": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/withholding-guide.pdf",
       "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/forms/worksheets/2026-pv-worksheet.pdf",
       "sourceDocument": "2026 PV Worksheet; 2025 Session Tax Alert",
       "sourcePublisher": "Comptroller of Maryland",
-      "verifiedOn": "2026-09-11"
+      "verifiedOn": "2026-12-01"
     },
     {
       "code": "ME",

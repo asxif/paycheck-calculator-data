@@ -1,5 +1,9 @@
 # Changelog
 
+## v2026.5 (2026-12-01)
+
+- **Maryland (MD):** Replaced single hardcoded 3.20% local rate with all 23 Maryland counties, Baltimore City, and the 2.25% nonresident local tax rate (`localTaxes` array in `state-tax-parameters.json`), including graduated local brackets for Anne Arundel County (`2.70% / 2.94% / 3.20%`) and Frederick County (`2.25% / 2.75% / 2.96% / 3.20%`). Source: Comptroller of Maryland CPB Memo "2026 Maryland State and Local Income Tax Withholding Information" (Feb 4, 2026) and 2026 Maryland Employer Withholding Guide.
+
 ## v2026.4 (2026-12-01)
 
 - **Indiana (IN):** Added all 92 Indiana county income tax rates (`localTaxes` array in `state-tax-parameters.json`, e.g. Marion `0.0202`, Hamilton `0.011`, Allen `0.0159`, Lake `0.015`, Boone `0.0171`), `basis: "state_taxable_income"` (annual wages minus Indiana WH-4 exemptions). Source: Indiana DOR Departmental Notice #1, Rev. 09/26, effective October 1, 2026 (`https://www.in.gov/dor/files/dn01.pdf`).
