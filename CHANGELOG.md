@@ -1,5 +1,9 @@
 # Changelog
 
+## v2026.4 (2026-12-01)
+
+- **Indiana (IN):** Added all 92 Indiana county income tax rates (`localTaxes` array in `state-tax-parameters.json`, e.g. Marion `0.0202`, Hamilton `0.011`, Allen `0.0159`, Lake `0.015`, Boone `0.0171`), `basis: "state_taxable_income"` (annual wages minus Indiana WH-4 exemptions). Source: Indiana DOR Departmental Notice #1, Rev. 09/26, effective October 1, 2026 (`https://www.in.gov/dor/files/dn01.pdf`).
+
 ## v2026.3 (2026-12-01)
 
 Reconciled 2026 state parameters against each state's official 2026 **employer withholding** tables and formulas:

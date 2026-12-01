@@ -22,6 +22,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": null,
       "source": "https://tax.alaska.gov/",
@@ -72,12 +73,230 @@
       ],
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [
+        {
+          "id": "birmingham",
+          "name": "Birmingham",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "bessemer",
+          "name": "Bessemer",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "auburn",
+          "name": "Auburn",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://www.auburnal.gov/revenue/tax-information/occupational-license-fee/",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "opelika",
+          "name": "Opelika",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "gadsden",
+          "name": "Gadsden",
+          "rate": 0.02,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "attalla",
+          "name": "Attalla",
+          "rate": 0.02,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "fairfield",
+          "name": "Fairfield",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "irondale",
+          "name": "Irondale",
+          "rate": 0.005,
+          "basis": "gross_wages",
+          "source": "https://cityofirondaleal.gov/occupational-license-fee/",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "leeds",
+          "name": "Leeds",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "midfield",
+          "name": "Midfield",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "macon-county",
+          "name": "Macon County",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://tfx.treasury.gov/sites/default/files/2024-03/v1p6c500a2.pdf",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "bear-creek",
+          "name": "Bear Creek",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "brilliant",
+          "name": "Brilliant",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "glencoe",
+          "name": "Glencoe",
+          "rate": 0.02,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "goodwater",
+          "name": "Goodwater",
+          "rate": 0.0075,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "guin",
+          "name": "Guin",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "hackleburg",
+          "name": "Hackleburg",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "haleyville",
+          "name": "Haleyville",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "hamilton",
+          "name": "Hamilton",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "lynn",
+          "name": "Lynn",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "mosses",
+          "name": "Mosses",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "rainbow-city",
+          "name": "Rainbow City",
+          "rate": 0.02,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "red-bay",
+          "name": "Red Bay",
+          "rate": 0.005,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "shorter",
+          "name": "Shorter",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "southside",
+          "name": "Southside",
+          "rate": 0.02,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "sulligent",
+          "name": "Sulligent",
+          "rate": 0.01,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "tuskegee",
+          "name": "Tuskegee",
+          "rate": 0.02,
+          "basis": "gross_wages",
+          "source": "https://almonline.org/TaxRates.aspx#OccupationalTax",
+          "verifiedOn": "2026-11-30"
+        }
+      ],
       "supplementalRate": 0.05,
       "supplementalSource": "https://www.revenue.alabama.gov/wp-content/uploads/2021/12/810-3-71-.02.pdf",
       "source": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
       "sourceDocument": "Withholding Tax Tables and Instructions for Employers (rev. January 2026)",
       "sourcePublisher": "Alabama DOR",
-      "verifiedOn": "2026-09-11"
+      "verifiedOn": "2026-11-30"
     },
     {
       "code": "AR",
@@ -138,6 +357,7 @@
       ],
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": 0.037,
       "supplementalSource": "https://www.dfa.arkansas.gov/wp-content/uploads/withholdInstructions.pdf",
       "source": "https://www.dfa.arkansas.gov/wp-content/uploads/whformula_2026.pdf",
@@ -162,6 +382,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": "https://azdor.gov/sites/default/files/document/FORMS_WITHHOLDING_2026_A-4_f.pdf",
       "source": "https://azdor.gov/forms/individual-income-tax-highlights",
@@ -270,6 +491,7 @@
           "verifiedOn": "2026-11-29"
         }
       ],
+      "localTaxes": [],
       "supplementalRate": 0.1023,
       "supplementalSource": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231ps.pdf",
       "source": "https://www.ftb.ca.gov/forms/2025/2025-540-booklet.html",
@@ -304,6 +526,7 @@
           "verifiedOn": "2026-11-29"
         }
       ],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": "https://tax.colorado.gov/sites/tax/files/documents/DR_1098_Colorado_Withholding_Worksheet_for_Employees.pdf",
       "source": "https://tax.colorado.gov/individual-income-tax-guide",
@@ -396,6 +619,7 @@
           "verifiedOn": "2026-11-29"
         }
       ],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-1.pdf",
       "source": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-7.pdf",
@@ -420,6 +644,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": "https://otr.cfo.dc.gov/",
       "source": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/2026_D40ES_Book_wLinks04012026.pdf",
@@ -512,6 +737,7 @@
           "verifiedOn": "2026-11-29"
         }
       ],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/",
       "source": "https://revenuefiles.delaware.gov/2025/PITForms_Instructions/Instructions/PIT-EST_Instructions_2026-01.pdf",
@@ -536,6 +762,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": null,
       "source": "https://floridarevenue.com/taxes/taxesfees/Pages/default.aspx",
@@ -560,6 +787,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": 0.0499,
       "supplementalSource": "https://dor.georgia.gov/document/document/2026-employers-tax-guide-updated-june-2026/download",
       "source": "https://dor.georgia.gov/taxes/important-tax-updates",
@@ -692,6 +920,7 @@
           "verifiedOn": "2026-11-29"
         }
       ],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": "https://files.hawaii.gov/tax/news/pubs/25BkltA.pdf",
       "source": "https://files.hawaii.gov/tax/news/announce/ann24-03.pdf",
@@ -716,6 +945,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": 0.038,
       "supplementalSource": "https://www.legis.iowa.gov/docs/iac/chapter/09-20-2023.701.307.pdf",
       "source": "https://revenue.iowa.gov/press-release/2025-10-21/idr-announces-2026-individual-income-tax-and-interest-rates",
@@ -740,6 +970,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": 0.053,
       "supplementalSource": "https://tax.idaho.gov/taxes/income-tax/withholding/computing/",
       "source": "https://tax.idaho.gov/",
@@ -764,6 +995,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/withholding/documents/currentyear/il-700-t.pdf",
       "source": "https://tax.illinois.gov/content/dam/soi/en/web/tax/research/publications/bulletins/documents/2026/fy-2026-15.pdf",
@@ -788,12 +1020,750 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [
+        {
+          "id": "adams",
+          "name": "Adams",
+          "rate": 0.016,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "allen",
+          "name": "Allen",
+          "rate": 0.0159,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "bartholomew",
+          "name": "Bartholomew",
+          "rate": 0.0175,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "benton",
+          "name": "Benton",
+          "rate": 0.0179,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "blackford",
+          "name": "Blackford",
+          "rate": 0.025,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "boone",
+          "name": "Boone",
+          "rate": 0.0171,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "brown",
+          "name": "Brown",
+          "rate": 0.025234,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "carroll",
+          "name": "Carroll",
+          "rate": 0.024733,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "cass",
+          "name": "Cass",
+          "rate": 0.0295,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "clark",
+          "name": "Clark",
+          "rate": 0.02,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "clay",
+          "name": "Clay",
+          "rate": 0.0235,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "clinton",
+          "name": "Clinton",
+          "rate": 0.0265,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "crawford",
+          "name": "Crawford",
+          "rate": 0.0165,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "daviess",
+          "name": "Daviess",
+          "rate": 0.015,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "dearborn",
+          "name": "Dearborn",
+          "rate": 0.014,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "decatur",
+          "name": "Decatur",
+          "rate": 0.0245,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "dekalb",
+          "name": "DeKalb",
+          "rate": 0.0213,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "delaware",
+          "name": "Delaware",
+          "rate": 0.015,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "dubois",
+          "name": "Dubois",
+          "rate": 0.012,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "elkhart",
+          "name": "Elkhart",
+          "rate": 0.02,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "fayette",
+          "name": "Fayette",
+          "rate": 0.0282,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "floyd",
+          "name": "Floyd",
+          "rate": 0.0189,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "fountain",
+          "name": "Fountain",
+          "rate": 0.021,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "franklin",
+          "name": "Franklin",
+          "rate": 0.017,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "fulton",
+          "name": "Fulton",
+          "rate": 0.0288,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "gibson",
+          "name": "Gibson",
+          "rate": 0.013,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "grant",
+          "name": "Grant",
+          "rate": 0.0275,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "greene",
+          "name": "Greene",
+          "rate": 0.0235,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "hamilton",
+          "name": "Hamilton",
+          "rate": 0.011,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "hancock",
+          "name": "Hancock",
+          "rate": 0.0194,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "harrison",
+          "name": "Harrison",
+          "rate": 0.01,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "hendricks",
+          "name": "Hendricks",
+          "rate": 0.017,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "henry",
+          "name": "Henry",
+          "rate": 0.0202,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "howard",
+          "name": "Howard",
+          "rate": 0.0235,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "huntington",
+          "name": "Huntington",
+          "rate": 0.0195,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "jackson",
+          "name": "Jackson",
+          "rate": 0.021,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "jasper",
+          "name": "Jasper",
+          "rate": 0.02864,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "jay",
+          "name": "Jay",
+          "rate": 0.025,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "jefferson",
+          "name": "Jefferson",
+          "rate": 0.0103,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "jennings",
+          "name": "Jennings",
+          "rate": 0.025,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "johnson",
+          "name": "Johnson",
+          "rate": 0.014,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "knox",
+          "name": "Knox",
+          "rate": 0.017,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "kosciusko",
+          "name": "Kosciusko",
+          "rate": 0.01,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "lagrange",
+          "name": "LaGrange",
+          "rate": 0.0165,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "lake",
+          "name": "Lake",
+          "rate": 0.015,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "laporte",
+          "name": "LaPorte",
+          "rate": 0.0145,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "lawrence",
+          "name": "Lawrence",
+          "rate": 0.0175,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "madison",
+          "name": "Madison",
+          "rate": 0.0225,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "marion",
+          "name": "Marion",
+          "rate": 0.0202,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "marshall",
+          "name": "Marshall",
+          "rate": 0.0125,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "martin",
+          "name": "Martin",
+          "rate": 0.025,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "miami",
+          "name": "Miami",
+          "rate": 0.0254,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "monroe",
+          "name": "Monroe",
+          "rate": 0.0214,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "montgomery",
+          "name": "Montgomery",
+          "rate": 0.0265,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "morgan",
+          "name": "Morgan",
+          "rate": 0.0272,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "newton",
+          "name": "Newton",
+          "rate": 0.01,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "noble",
+          "name": "Noble",
+          "rate": 0.0175,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "ohio",
+          "name": "Ohio",
+          "rate": 0.02,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "orange",
+          "name": "Orange",
+          "rate": 0.0175,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "owen",
+          "name": "Owen",
+          "rate": 0.025,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "parke",
+          "name": "Parke",
+          "rate": 0.0265,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "perry",
+          "name": "Perry",
+          "rate": 0.014,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "pike",
+          "name": "Pike",
+          "rate": 0.012,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "porter",
+          "name": "Porter",
+          "rate": 0.005,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "posey",
+          "name": "Posey",
+          "rate": 0.0145,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "pulaski",
+          "name": "Pulaski",
+          "rate": 0.0285,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "putnam",
+          "name": "Putnam",
+          "rate": 0.023,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "randolph",
+          "name": "Randolph",
+          "rate": 0.03,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "ripley",
+          "name": "Ripley",
+          "rate": 0.0238,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "rush",
+          "name": "Rush",
+          "rate": 0.0215,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "scott",
+          "name": "Scott",
+          "rate": 0.0216,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "shelby",
+          "name": "Shelby",
+          "rate": 0.017,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "spencer",
+          "name": "Spencer",
+          "rate": 0.008,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "st-joseph",
+          "name": "St. Joseph",
+          "rate": 0.0175,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "starke",
+          "name": "Starke",
+          "rate": 0.0171,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "steuben",
+          "name": "Steuben",
+          "rate": 0.0199,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "sullivan",
+          "name": "Sullivan",
+          "rate": 0.017,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "switzerland",
+          "name": "Switzerland",
+          "rate": 0.0145,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "tippecanoe",
+          "name": "Tippecanoe",
+          "rate": 0.0128,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "tipton",
+          "name": "Tipton",
+          "rate": 0.026,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "union",
+          "name": "Union",
+          "rate": 0.0275,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "vanderburgh",
+          "name": "Vanderburgh",
+          "rate": 0.0125,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "vermillion",
+          "name": "Vermillion",
+          "rate": 0.015,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "vigo",
+          "name": "Vigo",
+          "rate": 0.02,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "wabash",
+          "name": "Wabash",
+          "rate": 0.029,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "warren",
+          "name": "Warren",
+          "rate": 0.0212,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "warrick",
+          "name": "Warrick",
+          "rate": 0.01,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "washington",
+          "name": "Washington",
+          "rate": 0.02,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "wayne",
+          "name": "Wayne",
+          "rate": 0.0125,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "wells",
+          "name": "Wells",
+          "rate": 0.021,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "white",
+          "name": "White",
+          "rate": 0.0232,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        },
+        {
+          "id": "whitley",
+          "name": "Whitley",
+          "rate": 0.016829,
+          "basis": "state_taxable_income",
+          "source": "https://www.in.gov/dor/files/dn01.pdf",
+          "verifiedOn": "2026-12-01"
+        }
+      ],
       "supplementalRate": null,
       "supplementalSource": "https://www.in.gov/dor/files/dn01.pdf",
       "source": "https://forms.in.gov/Download.aspx?id=16915",
       "sourceDocument": "IT-40 Booklet, Schedule 3 Exemptions",
       "sourcePublisher": "Indiana DOR",
-      "verifiedOn": "2026-09-11"
+      "verifiedOn": "2026-12-01"
     },
     {
       "code": "KS",
@@ -830,6 +1800,7 @@
       ],
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": 0.05,
       "supplementalSource": "https://ksrevenue.gov/pdf/kw100.pdf",
       "source": "https://www.ksrevenue.gov/pdf/k-40es26.pdf",
@@ -854,6 +1825,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": "https://revenue.ky.gov/Forms/2026%20Withholding%20Formula.pdf",
       "source": "https://revenue.ky.gov/News/Pages/Kentucky-DOR-Announces-2026-Standard-Deduction.aspx",
@@ -878,6 +1850,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": "https://dam.ldr.la.gov/taxforms/1306-1-26.pdf",
       "source": "https://dam.ldr.la.gov/taxforms/IT540ESi-2026.pdf",
@@ -912,6 +1885,7 @@
           "verifiedOn": "2026-11-29"
         }
       ],
+      "localTaxes": [],
       "supplementalRate": 0.05,
       "supplementalSource": "https://www.mass.gov/doc/massachusetts-circular-m-income-tax-withholding-tables-at-50-effective-january-1-2026/download",
       "source": "https://www.mass.gov/info-details/massachusetts-personal-income-tax-exemptions",
@@ -1018,6 +1992,7 @@
       ],
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": 0.065,
       "supplementalSource": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/withholding-guide.pdf",
       "source": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/forms/worksheets/2026-pv-worksheet.pdf",
@@ -1091,6 +2066,7 @@
           "verifiedOn": "2026-11-29"
         }
       ],
+      "localTaxes": [],
       "supplementalRate": 0.05,
       "supplementalSource": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/26_wh_tab_instr.pdf",
       "source": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/2026-05/ind_tax_rate_sched_2026_rev.pdf",
@@ -1115,6 +2091,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": 0.0425,
       "supplementalSource": "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/SUW/TY2026/446_Withholding-Guide_2026.pdf",
       "source": "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/SUW/TY2026/446_Withholding-Guide_2026.pdf",
@@ -1200,6 +2177,7 @@
           "verifiedOn": "2026-11-29"
         }
       ],
+      "localTaxes": [],
       "supplementalRate": 0.0625,
       "supplementalSource": "https://www.revenue.state.mn.us/supplemental-payments",
       "source": "https://www.revenue.state.mn.us/sites/default/files/2025-12/inflation-adjusted-amounts-2026.pdf",
@@ -1290,6 +2268,7 @@
       ],
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": 0.047,
       "supplementalSource": "https://dor.mo.gov/forms/4282_2026.pdf",
       "source": "https://dor.mo.gov/forms/Withholding%20Formula_2026.pdf",
@@ -1332,6 +2311,7 @@
       ],
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": "https://www.dor.ms.gov/",
       "source": "https://www.dor.ms.gov/sites/default/files/tax-forms/business/89700251revised1.13.2026.pdf",
@@ -1383,6 +2363,7 @@
         }
       ],
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": 0.05,
       "supplementalSource": "https://revenuefiles.mt.gov/files/Forms/Montana_Employer_and_Information_Agent_Guide_with_Tax_Tables.pdf",
       "source": "https://revenue.mt.gov/news/recent-news/2026-withholding-updates",
@@ -1407,6 +2388,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": 0.0409,
       "supplementalSource": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
       "source": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
@@ -1470,6 +2452,7 @@
         }
       ],
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": 0.015,
       "supplementalSource": "https://www.tax.nd.gov/business/income-tax-withholding",
       "source": "https://www.tax.nd.gov/sites/www/files/documents/forms/software-developer/individual-income-forms/2025-iit-instructions.pdf",
@@ -1528,6 +2511,7 @@
       ],
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": 0.035,
       "supplementalSource": "https://revenue.nebraska.gov/sites/default/files/doc/business/Cir_En_2025/2026cir_en_whole.pdf",
       "source": "https://revenue.nebraska.gov/sites/default/files/doc/research/chronology/4-607table1.pdf",
@@ -1552,6 +2536,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": null,
       "source": "https://www.revenue.nh.gov/",
@@ -1708,6 +2693,7 @@
           "verifiedOn": "2026-11-29"
         }
       ],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": "https://www.nj.gov/treasury/taxation/pdf/current/njwt.pdf",
       "source": "https://www.nj.gov/treasury/taxation/njit2.shtml",
@@ -1807,6 +2793,7 @@
         }
       ],
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": 0.059,
       "supplementalSource": "https://www.tax.newmexico.gov/",
       "source": "https://realfile.tax.newmexico.gov/2025pit-1.pdf",
@@ -1831,6 +2818,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": null,
       "source": "https://tax.nv.gov/",
@@ -1985,6 +2973,7 @@
           "verifiedOn": "2026-11-29"
         }
       ],
+      "localTaxes": [],
       "supplementalRate": 0.117,
       "supplementalSource": "https://www.tax.ny.gov/pdf/publications/withholding/nys50_t_nys.pdf",
       "source": "https://www.tax.ny.gov/pdf/current_forms/it/it2105i.pdf",
@@ -2009,12 +2998,62 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [
+        {
+          "id": "columbus",
+          "name": "Columbus",
+          "rate": 0.025,
+          "basis": "gross_wages",
+          "source": "https://tfx.treasury.gov/sites/default/files/2024-03/v1p6c500a2.pdf",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "cleveland",
+          "name": "Cleveland",
+          "rate": 0.025,
+          "basis": "gross_wages",
+          "source": "https://tfx.treasury.gov/sites/default/files/2024-03/v1p6c500a2.pdf",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "cincinnati",
+          "name": "Cincinnati",
+          "rate": 0.018,
+          "basis": "gross_wages",
+          "source": "https://tfx.treasury.gov/sites/default/files/2024-03/v1p6c500a2.pdf",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "toledo",
+          "name": "Toledo",
+          "rate": 0.025,
+          "basis": "gross_wages",
+          "source": "https://tfx.treasury.gov/sites/default/files/2024-03/v1p6c500a2.pdf",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "akron",
+          "name": "Akron",
+          "rate": 0.025,
+          "basis": "gross_wages",
+          "source": "https://tfx.treasury.gov/sites/default/files/2024-03/v1p6c500a2.pdf",
+          "verifiedOn": "2026-11-30"
+        },
+        {
+          "id": "dayton",
+          "name": "Dayton",
+          "rate": 0.025,
+          "basis": "gross_wages",
+          "source": "https://tfx.treasury.gov/sites/default/files/2024-03/v1p6c500a2.pdf",
+          "verifiedOn": "2026-11-30"
+        }
+      ],
       "supplementalRate": 0.0275,
       "supplementalSource": "https://tax.ohio.gov/help-center/faqs/employer-withholding/employer-withholding",
       "source": "https://codes.ohio.gov/ohio-revised-code/section-5747.025",
       "sourceDocument": "2025 IT 1040 Booklet; ORC 5747.025",
       "sourcePublisher": "Ohio Dept of Taxation",
-      "verifiedOn": "2026-09-11"
+      "verifiedOn": "2026-11-30"
     },
     {
       "code": "OK",
@@ -2067,6 +3106,7 @@
       ],
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": 0.045,
       "supplementalSource": "https://www.oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/businesses/withholding-tables/WHTables-2026.pdf",
       "source": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/individuals/current/511-Pkt.pdf",
@@ -2135,6 +3175,7 @@
           "verifiedOn": "2026-11-29"
         }
       ],
+      "localTaxes": [],
       "supplementalRate": 0.08,
       "supplementalSource": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2026.pdf",
       "source": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2026.pdf",
@@ -2159,6 +3200,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": 0.0307,
       "supplementalSource": "https://www.pa.gov/",
       "source": "https://www.pa.gov/agencies/revenue/forms-and-publications/pa-personal-income-tax-guide/deductions-and-credits",
@@ -2219,6 +3261,7 @@
           "verifiedOn": "2026-11-29"
         }
       ],
+      "localTaxes": [],
       "supplementalRate": 0.0599,
       "supplementalSource": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2025-12/2026%20Withholding%20Tax%20Booklet.pdf",
       "source": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2025-11/ADV_2025_22_Inflation_Adjustments.pdf",
@@ -2261,6 +3304,7 @@
       ],
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": "https://dor.sc.gov/sites/dor/files/forms/WH1603_2026.pdf",
       "source": "https://dor.sc.gov/sites/dor/files/policies/IL26-20.pdf",
@@ -2285,6 +3329,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": null,
       "source": "https://dor.sd.gov/",
@@ -2309,6 +3354,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": null,
       "source": "https://www.tn.gov/revenue.html",
@@ -2333,6 +3379,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": null,
       "source": "https://comptroller.texas.gov/taxes/",
@@ -2357,6 +3404,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": "https://files.tax.utah.gov/tax/forms/pubs/pub-14.pdf",
       "source": "https://incometax.utah.gov/credits/taxpayer-tax-credit",
@@ -2381,6 +3429,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": 0.0575,
       "supplementalSource": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/employer-withholding-instructions.pdf",
       "source": "https://www.tax.virginia.gov/deductions",
@@ -2439,6 +3488,7 @@
       ],
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": "https://tax.vermont.gov/sites/tax/files/documents/GB-1210-2026.pdf",
       "source": "https://tax.vermont.gov/sites/tax/files/documents/Income-Booklet-2025.pdf",
@@ -2482,6 +3532,7 @@
           "verifiedOn": "2026-09-11"
         }
       ],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": null,
       "source": "https://dor.wa.gov/",
@@ -2540,6 +3591,7 @@
       ],
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": "https://www.revenue.wi.gov/DOR%20Publications/pb166.pdf",
       "source": "https://www.revenue.wi.gov/TaxForms2026/2026-Form1-ES-Inst.pdf",
@@ -2606,6 +3658,7 @@
       ],
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": "https://tax.wv.gov/Documents/Withholding/it100.2a.pdf",
       "source": "https://tax.wv.gov/Documents/PIT/2025/it140.PersonalIncomeTaxFormsAndInstructions.2025.pdf",
@@ -2630,6 +3683,7 @@
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
+      "localTaxes": [],
       "supplementalRate": null,
       "supplementalSource": null,
       "source": "https://revenue.wyo.gov/",
