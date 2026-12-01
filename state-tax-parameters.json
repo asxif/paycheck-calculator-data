@@ -1,6 +1,6 @@
 {
   "taxYear": 2026,
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-01",
   "license": "CC BY 4.0",
   "attribution": "Source: Paycheck Calculator (paycheck-calculator.co)",
   "jurisdictionsCount": 51,
@@ -38,7 +38,7 @@
       "deductionType": "standard",
       "standardDeductionSingle": 3000,
       "standardDeductionMarriedJoint": 8500,
-      "standardDeductionHeadOfHousehold": null,
+      "standardDeductionHeadOfHousehold": 5200,
       "exemptionPerPerson": 1500,
       "exemptionPerDependent": 1000,
       "exemptionIsCredit": false,
@@ -172,15 +172,15 @@
     {
       "code": "CA",
       "state": "California",
-      "dataYear": 2025,
+      "dataYear": 2026,
       "taxType": "ca_progressive",
       "topRatePercent": 13.3,
       "deductionType": "standard",
       "standardDeductionSingle": 5706,
       "standardDeductionMarriedJoint": 11412,
-      "standardDeductionHeadOfHousehold": null,
-      "exemptionPerPerson": 153,
-      "exemptionPerDependent": 475,
+      "standardDeductionHeadOfHousehold": 11412,
+      "exemptionPerPerson": 168.3,
+      "exemptionPerDependent": 168.3,
       "exemptionIsCredit": true,
       "bracketsSingle": [
         {
@@ -438,7 +438,7 @@
       "standardDeductionMarriedJoint": 6500,
       "standardDeductionHeadOfHousehold": null,
       "exemptionPerPerson": 110,
-      "exemptionPerDependent": null,
+      "exemptionPerDependent": 110,
       "exemptionIsCredit": true,
       "bracketsSingle": [
         {
@@ -577,8 +577,8 @@
       "standardDeductionSingle": 8000,
       "standardDeductionMarriedJoint": 16000,
       "standardDeductionHeadOfHousehold": 12000,
-      "exemptionPerPerson": null,
-      "exemptionPerDependent": null,
+      "exemptionPerPerson": 1144,
+      "exemptionPerDependent": 1144,
       "exemptionIsCredit": false,
       "bracketsSingle": [
         {
@@ -726,13 +726,13 @@
     {
       "code": "ID",
       "state": "Idaho",
-      "dataYear": 2025,
+      "dataYear": 2026,
       "taxType": "flat",
-      "topRatePercent": 5.8,
+      "topRatePercent": 5.3,
       "deductionType": "federal_conform",
-      "standardDeductionSingle": 15750,
-      "standardDeductionMarriedJoint": 31500,
-      "standardDeductionHeadOfHousehold": 23625,
+      "standardDeductionSingle": 16100,
+      "standardDeductionMarriedJoint": 32200,
+      "standardDeductionHeadOfHousehold": 16100,
       "exemptionPerPerson": null,
       "exemptionPerDependent": null,
       "exemptionIsCredit": false,
@@ -742,8 +742,8 @@
       "payrollPrograms": [],
       "supplementalRate": 0.053,
       "supplementalSource": "https://tax.idaho.gov/taxes/income-tax/withholding/computing/",
-      "source": "https://tax.idaho.gov/wp-content/uploads/forms/EIN00046/EIN00046_03-02-2026.pdf",
-      "sourceDocument": "Individual Income Tax Instructions (rev. 03-02-2026)",
+      "source": "https://tax.idaho.gov/",
+      "sourceDocument": "EPB00744 Table for Percentage Computation Method (07-23-2026)",
       "sourcePublisher": "Idaho State Tax Commission",
       "verifiedOn": "2026-09-11"
     },
@@ -758,7 +758,7 @@
       "standardDeductionMarriedJoint": null,
       "standardDeductionHeadOfHousehold": null,
       "exemptionPerPerson": 2925,
-      "exemptionPerDependent": null,
+      "exemptionPerDependent": 2925,
       "exemptionIsCredit": false,
       "bracketsSingle": null,
       "bracketsMarriedJoint": null,
@@ -926,11 +926,11 @@
       "taxType": "md_progressive",
       "topRatePercent": 5.75,
       "deductionType": "standard",
-      "standardDeductionSingle": 3350,
-      "standardDeductionMarriedJoint": 6700,
-      "standardDeductionHeadOfHousehold": null,
+      "standardDeductionSingle": 3400,
+      "standardDeductionMarriedJoint": 6800,
+      "standardDeductionHeadOfHousehold": 3400,
       "exemptionPerPerson": 3200,
-      "exemptionPerDependent": null,
+      "exemptionPerDependent": 3200,
       "exemptionIsCredit": false,
       "bracketsSingle": [
         {
@@ -1109,7 +1109,7 @@
       "standardDeductionMarriedJoint": null,
       "standardDeductionHeadOfHousehold": null,
       "exemptionPerPerson": 5900,
-      "exemptionPerDependent": null,
+      "exemptionPerDependent": 5900,
       "exemptionIsCredit": false,
       "bracketsSingle": null,
       "bracketsMarriedJoint": null,
@@ -1301,17 +1301,35 @@
       "code": "MS",
       "state": "Mississippi",
       "dataYear": 2026,
-      "taxType": "flat",
-      "topRatePercent": 4.7,
+      "taxType": "progressive",
+      "topRatePercent": 4,
       "deductionType": "standard",
       "standardDeductionSingle": 2300,
       "standardDeductionMarriedJoint": 4600,
-      "standardDeductionHeadOfHousehold": null,
+      "standardDeductionHeadOfHousehold": 3400,
       "exemptionPerPerson": 6000,
-      "exemptionPerDependent": null,
+      "exemptionPerDependent": 1500,
       "exemptionIsCredit": false,
-      "bracketsSingle": null,
-      "bracketsMarriedJoint": null,
+      "bracketsSingle": [
+        {
+          "limit": 10000,
+          "rate": 0
+        },
+        {
+          "limit": null,
+          "rate": 0.04
+        }
+      ],
+      "bracketsMarriedJoint": [
+        {
+          "limit": 10000,
+          "rate": 0
+        },
+        {
+          "limit": null,
+          "rate": 0.04
+        }
+      ],
       "bracketsHeadOfHousehold": null,
       "payrollPrograms": [],
       "supplementalRate": null,
@@ -1618,7 +1636,40 @@
           "rate": 0.1075
         }
       ],
-      "bracketsHeadOfHousehold": null,
+      "bracketsHeadOfHousehold": [
+        {
+          "limit": 20000,
+          "rate": 0.014
+        },
+        {
+          "limit": 50000,
+          "rate": 0.0175
+        },
+        {
+          "limit": 70000,
+          "rate": 0.0245
+        },
+        {
+          "limit": 80000,
+          "rate": 0.035
+        },
+        {
+          "limit": 150000,
+          "rate": 0.05525
+        },
+        {
+          "limit": 500000,
+          "rate": 0.0637
+        },
+        {
+          "limit": 1000000,
+          "rate": 0.0897
+        },
+        {
+          "limit": null,
+          "rate": 0.1075
+        }
+      ],
       "payrollPrograms": [
         {
           "id": "njTdi",
@@ -1729,7 +1780,32 @@
           "rate": 0.059
         }
       ],
-      "bracketsHeadOfHousehold": null,
+      "bracketsHeadOfHousehold": [
+        {
+          "limit": 8000,
+          "rate": 0.015
+        },
+        {
+          "limit": 25000,
+          "rate": 0.032
+        },
+        {
+          "limit": 50000,
+          "rate": 0.043
+        },
+        {
+          "limit": 100000,
+          "rate": 0.047
+        },
+        {
+          "limit": 315000,
+          "rate": 0.049
+        },
+        {
+          "limit": null,
+          "rate": 0.059
+        }
+      ],
       "payrollPrograms": [],
       "supplementalRate": 0.059,
       "supplementalSource": "https://www.tax.newmexico.gov/",
@@ -1919,15 +1995,15 @@
     {
       "code": "OH",
       "state": "Ohio",
-      "dataYear": 2025,
+      "dataYear": 2026,
       "taxType": "oh_progressive",
       "topRatePercent": 2.75,
       "deductionType": "personal_exemption",
       "standardDeductionSingle": null,
       "standardDeductionMarriedJoint": null,
       "standardDeductionHeadOfHousehold": null,
-      "exemptionPerPerson": 2400,
-      "exemptionPerDependent": null,
+      "exemptionPerPerson": 650,
+      "exemptionPerDependent": 650,
       "exemptionIsCredit": false,
       "bracketsSingle": null,
       "bracketsMarriedJoint": null,
@@ -2269,14 +2345,14 @@
       "state": "Utah",
       "dataYear": 2025,
       "taxType": "flat",
-      "topRatePercent": 4.65,
+      "topRatePercent": 4.45,
       "deductionType": "credit",
       "standardDeductionSingle": null,
       "standardDeductionMarriedJoint": null,
       "standardDeductionHeadOfHousehold": null,
       "exemptionPerPerson": null,
-      "exemptionPerDependent": 2111,
-      "exemptionIsCredit": true,
+      "exemptionPerDependent": null,
+      "exemptionIsCredit": false,
       "bracketsSingle": null,
       "bracketsMarriedJoint": null,
       "bracketsHeadOfHousehold": null,
@@ -2299,7 +2375,7 @@
       "standardDeductionMarriedJoint": 17500,
       "standardDeductionHeadOfHousehold": null,
       "exemptionPerPerson": 930,
-      "exemptionPerDependent": null,
+      "exemptionPerDependent": 930,
       "exemptionIsCredit": false,
       "bracketsSingle": null,
       "bracketsMarriedJoint": null,
